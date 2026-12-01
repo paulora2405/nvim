@@ -34,7 +34,7 @@ end, { desc = "Workspace Symbols" })
 
 -- Format file
 vim.keymap.set({ "n", "i" }, "<C-f>", function()
-  vim.lsp.buf.format()
+  LazyVim.format({ force = true })
 end, { desc = "Format File" })
 
 -- g-commands (LSP navigation)

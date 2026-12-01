@@ -4,3 +4,4 @@
 
 vim.opt.scrolloff = 15 -- Lines of context
 vim.opt.number = true
+vim.g.autoformat = false
